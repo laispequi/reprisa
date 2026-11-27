@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  --creme: #faeeda;
+  --creme-2: #f5e2c4;
+  --marrom: #4a1b0c;
+  --coral: #d85a30;
+  --ambar: #ef9f27;
+  --ferrugem: #993c1d;
+}
+
+@theme inline {
+  --color-creme: var(--creme);
+  --color-creme-2: var(--creme-2);
+  --color-marrom: var(--marrom);
+  --color-coral: var(--coral);
+  --color-ambar: var(--ambar);
+  --color-ferrugem: var(--ferrugem);
+  --font-letreiro: var(--font-monoton);
+  --font-titulo: var(--font-righteous);
+}
+
+body {
+  background: var(--creme);
+  color: var(--marrom);
+}
+
+/* Sol poente em faixas (assinatura visual da marca) */
+.sol {
+  border-radius: 999px 999px 16px 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.sol > span {
+  flex: 1;
+}
+
+/* Foto de produto em formato de arco */
+.arco {
+  border-radius: 999px 999px 12px 12px;
+}
