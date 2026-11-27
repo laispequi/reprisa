@@ -1,0 +1,21 @@
+# ambiente e temporarios
+.venv/
+__pycache__/
+fatiado/
+*.pkl
+*.tmp
+
+# arquivos de terceiros que NAO podem ser redistribuidos / nao usados
+onemakershow-referencia/
+vinsash/
+
+# versoes antigas de saida (o projeto final esta em saida_projeto/)
+saida3mf/
+saida3mf_v2/
+saida/*
+!saida/Reprisa-Disquete-corpo.stl
+!saida/Reprisa-Disquete-etiqueta.stl
+!saida/Reprisa-Etiqueta-0*.stl
+!saida/previa-etiquetas.png
+saida2/render-caixa-faixas-*.png
+saida2/_*
