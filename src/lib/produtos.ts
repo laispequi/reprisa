@@ -15,7 +15,7 @@ export type Produto = {
   podeVender?: boolean | "pendente";
 };
 
-export const categorias = ["Áudio", "TV e vídeo", "Games", "Telefonia", "Escritório"] as const;
+export const categorias = ["Áudio", "TV e vídeo", "Games", "Telefonia", "Escritório", "Decoração"] as const;
 export type Categoria = (typeof categorias)[number];
 
 export const produtos: Produto[] = [
@@ -90,6 +90,38 @@ export const produtos: Produto[] = [
       "A bola volta sozinha para o lançador",
       "Tabela com aro, rede e laterais em grade",
       "13 x 24 x 27 cm",
+    ],
+    podeVender: true,
+  },
+  {
+    slug: "cinzeiro-vinil",
+    nome: "Cinzeiro Vinil",
+    categoria: "Decoração",
+    preco: null,
+    resumo: "Um disco de vinil que virou cinzeiro de enfeite, com rótulo de paródia.",
+    cor: "#FAC775",
+    fotos: ["/produtos/real-cinzeiro-vinil.webp", "/produtos/cinzeiro-vinil-1.webp"],
+    destaques: [
+      "Disco preto com sulcos brancos e 3 apoios na borda",
+      "Rótulo de paródia: Último Trago, de Bituca & Os Isqueiros",
+      "Peça decorativa: não use com cigarro aceso",
+      "12 cm de diâmetro",
+    ],
+    podeVender: true,
+  },
+  {
+    slug: "cinzeiro-boteco",
+    nome: "Cinzeiro de Boteco",
+    categoria: "Decoração",
+    preco: null,
+    resumo: "O cinzeiro redondo da mesa de bar, com o medalhão da Cerveja Reprisa Pilsen.",
+    cor: "#F5C4B3",
+    fotos: ["/produtos/real-cinzeiro-boteco.webp", "/produtos/cinzeiro-boteco-1.webp"],
+    destaques: [
+      "3 apoios na borda, como o de boteco",
+      "Medalhão Cerveja Reprisa Pilsen no fundo",
+      "Peça decorativa: não use com cigarro aceso",
+      "12 x 2,6 cm",
     ],
     podeVender: true,
   },
