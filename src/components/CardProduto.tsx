@@ -11,7 +11,7 @@ export function CardProduto({ produto }: { produto: Produto }) {
         style={{ background: produto.cor }}
       >
         {capa ? (
-          <Image src={capa} alt={produto.nome} fill sizes="(min-width: 768px) 25vw, 50vw" className="object-contain p-3" />
+          <Image src={capa} alt={produto.nome} fill sizes="(min-width: 768px) 25vw, 50vw" className={capa.includes("/real-") ? "object-cover" : "object-contain p-3"} />
         ) : (
           <span className="text-ferrugem text-sm">foto em breve</span>
         )}

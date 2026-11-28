@@ -33,7 +33,7 @@ async function ProdutoConteudo({ params }: { params: Promise<{ slug: string }> }
         <div>
           <div className="arco relative h-80 md:h-[460px] flex items-end justify-center pb-8 overflow-hidden" style={{ background: produto.cor }}>
             {produto.fotos?.length ? (
-              <Image src={produto.fotos[0]} alt={produto.nome} fill priority sizes="(min-width: 768px) 50vw, 100vw" className="object-contain p-6" />
+              <Image src={produto.fotos[0]} alt={produto.nome} fill priority sizes="(min-width: 768px) 50vw, 100vw" className={produto.fotos[0].includes("/real-") ? "object-cover" : "object-contain p-6"} />
             ) : (
               <span className="text-ferrugem">foto em breve</span>
             )}
@@ -42,7 +42,7 @@ async function ProdutoConteudo({ params }: { params: Promise<{ slug: string }> }
             <div className="grid grid-cols-3 gap-3 mt-3">
               {produto.fotos.slice(1).map((f) => (
                 <div key={f} className="relative h-36 rounded-2xl overflow-hidden" style={{ background: produto.cor }}>
-                  <Image src={f} alt={produto.nome} fill sizes="(min-width: 768px) 16vw, 33vw" className="object-contain p-2" />
+                  <Image src={f} alt={produto.nome} fill sizes="(min-width: 768px) 16vw, 33vw" className={f.includes("/real-") ? "object-cover" : "object-contain p-2"} />
                 </div>
               ))}
             </div>

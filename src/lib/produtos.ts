@@ -26,7 +26,7 @@ export const produtos: Produto[] = [
     preco: 89.9,
     resumo: "Lembra dos disquetes dos jogos? Eles voltaram, agora segurando o seu copo.",
     cor: "#F5C4B3",
-    fotos: ["/produtos/disquetes-1.webp", "/produtos/disquetes-2.webp"],
+    fotos: ["/produtos/real-disquetes.webp", "/produtos/disquetes-1.webp", "/produtos/disquetes-2.webp"],
     descricao: [
       "Para alguns, é só um porta-copos. Para quem viveu os anos 90, é a prateleira do quarto, o computador da família e aquela pilha de disquetes que a gente não deixava ninguém encostar.",
       "Cada porta-copos tem o tamanho de um disquete 3,5\" de verdade, com etiqueta de paródia de um jogo clássico. Eles vêm guardados numa caixa com o sol listrado e o logo Reprisa.",
@@ -52,7 +52,7 @@ export const produtos: Produto[] = [
     preco: null,
     resumo: "Uma vitrola de maleta que guarda 6 discos porta-copos.",
     cor: "#FAC775",
-    fotos: ["/produtos/vitrola-1.webp", "/produtos/vitrola-2.webp", "/produtos/discos.webp"],
+    fotos: ["/produtos/real-vitrola.webp", "/produtos/vitrola-1.webp", "/produtos/vitrola-2.webp", "/produtos/discos.webp"],
     destaques: [
       "6 discos porta-copos (9,2 cm) com sulcos brancos",
       "Rótulos com paródias de álbuns de verdade",
@@ -68,7 +68,7 @@ export const produtos: Produto[] = [
     preco: null,
     resumo: "Uma jukebox de verdade em miniatura, com 6 discos porta-copos guardados dentro.",
     cor: "#F0997B",
-    fotos: ["/produtos/jukebox-1.webp", "/produtos/jukebox-2.webp", "/produtos/discos.webp"],
+    fotos: ["/produtos/real-jukebox.webp", "/produtos/jukebox-1.webp", "/produtos/jukebox-2.webp", "/produtos/discos.webp"],
     destaques: [
       "6 discos porta-copos (9,2 cm) com sulcos brancos",
       "Rótulos com paródias de álbuns de verdade",
@@ -84,7 +84,7 @@ export const produtos: Produto[] = [
     preco: null,
     resumo: "O basquete de fliperama em versão de mesa: aperta, solta e cesta!",
     cor: "#F5C4B3",
-    fotos: ["/produtos/basquete-1.webp", "/produtos/basquete-2.webp"],
+    fotos: ["/produtos/real-basquete.webp", "/produtos/basquete-1.webp", "/produtos/basquete-2.webp"],
     destaques: [
       "Lançador de lâmina: aperte o botão e solte",
       "A bola volta sozinha para o lançador",
