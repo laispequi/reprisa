@@ -1,5 +1,4 @@
-// Catálogo de EXEMPLO para montar o layout. Será substituído pelos produtos
-// reais (cadastrados no painel / Supabase) nas próximas fases.
+// Catálogo da loja. Será migrado para o painel / Supabase nas próximas fases.
 
 export type Produto = {
   slug: string;
@@ -20,12 +19,6 @@ export const categorias = ["Áudio", "TV e vídeo", "Games", "Telefonia", "Escri
 export type Categoria = (typeof categorias)[number];
 
 export const produtos: Produto[] = [
-  { slug: "mini-tv-de-tubo", nome: "Mini TV de tubo", categoria: "TV e vídeo", preco: null, resumo: "Exemplo de produto.", cor: "#F5C4B3" },
-  { slug: "porta-fita-cassete", nome: "Porta-fita cassete", categoria: "Áudio", preco: null, resumo: "Exemplo de produto.", cor: "#FAC775" },
-  { slug: "toca-fitas-portatil", nome: "Toca-fitas portátil", categoria: "Áudio", preco: null, resumo: "Exemplo de produto.", cor: "#F0997B" },
-  { slug: "telefone-de-disco", nome: "Telefone de disco", categoria: "Telefonia", preco: null, resumo: "Exemplo de produto.", cor: "#F5C4B3" },
-  { slug: "fliperama-de-mesa", nome: "Fliperama de mesa", categoria: "Games", preco: null, resumo: "Exemplo de produto.", cor: "#FAC775" },
-  { slug: "videogame-portatil", nome: "Videogame portátil", categoria: "Games", preco: null, resumo: "Exemplo de produto.", cor: "#F0997B" },
   {
     slug: "disquetes-porta-copos",
     nome: "Disquetes Porta-Copos",
@@ -100,7 +93,6 @@ export const produtos: Produto[] = [
     ],
     podeVender: true,
   },
-  { slug: "radio-relogio", nome: "Rádio-relógio", categoria: "Áudio", preco: null, resumo: "Exemplo de produto.", cor: "#FAC775" },
 ];
 
 export function buscarProduto(slug: string) {

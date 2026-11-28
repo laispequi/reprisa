@@ -15,7 +15,7 @@ export function Catalogo() {
     <>
       <div className="flex flex-wrap gap-2 mb-8">
         <button className={botao(filtro === null)} onClick={() => setFiltro(null)}>Todos</button>
-        {categorias.map((c) => (
+        {categorias.filter((c) => produtos.some((p) => p.categoria === c)).map((c) => (
           <button key={c} className={botao(filtro === c)} onClick={() => setFiltro(c)}>{c}</button>
         ))}
       </div>
