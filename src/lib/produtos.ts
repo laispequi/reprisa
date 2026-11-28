@@ -36,12 +36,13 @@ export const produtos: Produto[] = [
     fotos: ["/produtos/disquetes-1.webp", "/produtos/disquetes-2.webp"],
     descricao: [
       "Para alguns, é só um porta-copos. Para quem viveu os anos 90, é a prateleira do quarto, o computador da família e aquela pilha de disquetes que a gente não deixava ninguém encostar.",
-      "Cada porta-copos tem o tamanho de um disquete 3,5\" de verdade, com etiqueta para escrever o jogo que marcou a sua infância.",
+      "Cada porta-copos tem o tamanho de um disquete 3,5\" de verdade, com etiqueta de paródia de um jogo clássico. Eles vêm guardados numa caixa com o sol listrado e o logo Reprisa.",
     ],
     destaques: [
-      "Kit com 6 disquetes porta-copos",
+      "Kit com 12 disquetes porta-copos e caixa",
       "Tamanho real de disquete 3,5\" (9 x 9,4 cm)",
-      "Etiqueta em branco para personalizar",
+      "Etiquetas com paródias de jogos clássicos",
+      "Caixa com o sol listrado e o logo Reprisa",
       "Disquetes coloridos",
     ],
     // Modelo de NOT a lizard (domínio público), ajustado para 90 x 94 x 3,2 mm.
