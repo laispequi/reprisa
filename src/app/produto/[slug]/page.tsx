@@ -1,4 +1,5 @@
 import { Suspense } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { buscarProduto, formatarPreco, produtos } from "@/lib/produtos";
@@ -29,8 +30,23 @@ async function ProdutoConteudo({ params }: { params: Promise<{ slug: string }> }
     <section className="py-6">
       <Link href="/loja" className="text-coral hover:underline text-sm">← Voltar para a loja</Link>
       <div className="grid md:grid-cols-2 gap-10 mt-6">
-        <div className="arco h-80 md:h-[460px] flex items-end justify-center pb-8" style={{ background: produto.cor }}>
-          <span className="text-ferrugem">foto em breve</span>
+        <div>
+          <div className="arco relative h-80 md:h-[460px] flex items-end justify-center pb-8 overflow-hidden" style={{ background: produto.cor }}>
+            {produto.fotos?.length ? (
+              <Image src={produto.fotos[0]} alt={produto.nome} fill priority sizes="(min-width: 768px) 50vw, 100vw" className="object-contain p-6" />
+            ) : (
+              <span className="text-ferrugem">foto em breve</span>
+            )}
+          </div>
+          {produto.fotos && produto.fotos.length > 1 && (
+            <div className="grid grid-cols-3 gap-3 mt-3">
+              {produto.fotos.slice(1).map((f) => (
+                <div key={f} className="relative h-36 rounded-2xl overflow-hidden" style={{ background: produto.cor }}>
+                  <Image src={f} alt={produto.nome} fill sizes="(min-width: 768px) 16vw, 33vw" className="object-contain p-2" />
+                </div>
+              ))}
+            </div>
+          )}
         </div>
         <div>
           <p className="text-ferrugem text-sm">{produto.categoria}</p>
